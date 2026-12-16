@@ -1,189 +1,117 @@
-<h1 align="center">Hi 👋, I'm Gaurav Kumar</h1>
-
-<h3 align="center">
-Full-Stack Developer | Software Engineer | Building Scalable Web Applications
-</h3>
+<!-- ═══════════════════════  HERO  ═══════════════════════ -->
+<p align="center">
+  <img src="./assets/hero-3d.svg" alt="Gaurav Kumar — Full-Stack Developer" width="100%"/>
+</p>
 
 <p align="center">
-  <a href="https://github.com/gaurav01kumar">
-    <img src="https://komarev.com/ghpvc/?username=gaurav01kumar&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=7DF9FF&center=true&vCenter=true&width=720&lines=Building+scalable+SaaS+products+%F0%9F%9A%80;Banking+%26+Microfinance+systems+%F0%9F%8F%A6;AI-powered+apps+%26+automation+%F0%9F%A4%96;Real-time+%26+Web3+experiments+%E2%9A%A1;Turning+ideas+into+production+%F0%9F%9B%A0%EF%B8%8F" alt="Typing SVG"/>
   </a>
 </p>
 
----
-
-### 👨‍💻 About Me
-
-I'm a **Full-Stack Developer** from **Bihar, India**, passionate about building scalable, user-focused applications and solving real-world problems through technology.
-
-* 🔭 Currently working on **production-grade web applications and SaaS products**
-* 🌱 Currently learning **React Native, advanced animations, system design, and scalable architecture**
-* 🚀 Interested in **AI, Web3, real-time applications, and developer-focused products**
-* 💻 Experienced in building applications using **React, Node.js, Java, Spring Boot, Django, Laravel, and PostgreSQL**
-* 🧠 Interested in **system design, backend architecture, APIs, databases, and performance optimization**
-* 🛠️ I enjoy turning ideas into **complete, production-ready products**
-* 💬 Ask me about **React, Node.js, Express, Java, Spring Boot, MongoDB, PostgreSQL, REST APIs, and full-stack development**
-* 📫 Reach me at **[gauravkumar1raj@gmail.com](mailto:gauravkumar1raj@gmail.com)**
-
----
-
-### 🚀 What I Build
-
-* 🌐 Full-Stack Web Applications
-* 📊 SaaS & Business Management Platforms
-* 🏦 Banking & Microfinance Systems
-* 🎓 Education & Learning Platforms
-* 🎟️ Event & Ticketing Platforms
-* 🤖 AI-powered Applications
-* ⚡ Real-Time & Collaborative Applications
-* 🎮 Web3 & Multiplayer Game Concepts
-
----
-
-### 🧰 Tech Stack
-
-#### Frontend
-
-<p align="left">
-<a href="https://react.dev/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="45" height="45" alt="React"/></a>
-<a href="https://nextjs.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" width="45" height="45" alt="Next.js"/></a>
-<a href="https://reactnative.dev/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="45" height="45" alt="React Native"/></a>
-<a href="https://www.typescriptlang.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="45" height="45" alt="TypeScript"/></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="45" height="45" alt="JavaScript"/></a>
-<a href="https://tailwindcss.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" width="45" height="45" alt="TailwindCSS"/></a>
-<a href="https://getbootstrap.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" width="45" height="45" alt="Bootstrap"/></a>
-<a href="https://sass-lang.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" width="45" height="45" alt="Sass"/></a>
-</p>
-
-#### Backend
-
-<p align="left">
-<a href="https://nodejs.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="50" height="50" alt="Node.js"/></a>
-<a href="https://expressjs.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" width="50" height="50" alt="Express"/></a>
-<a href="https://www.java.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="45" height="45" alt="Java"/></a>
-<a href="https://spring.io/" target="_blank"><img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" width="45" height="45" alt="Spring Boot"/></a>
-<a href="https://www.python.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="45" height="45" alt="Python"/></a>
-<a href="https://www.djangoproject.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/django/django-plain.svg" width="45" height="45" alt="Django"/></a>
-<a href="https://laravel.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-original.svg" width="45" height="45" alt="Laravel"/></a>
-</p>
-
-#### Databases
-
-<p align="left">
-<a href="https://www.postgresql.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" width="50" height="50" alt="PostgreSQL"/></a>
-<a href="https://www.mongodb.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" width="50" height="50" alt="MongoDB"/></a>
-<a href="https://www.mysql.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="50" height="50" alt="MySQL"/></a>
-</p>
-
-#### DevOps & Tools
-
-<p align="left">
-<a href="https://aws.amazon.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="55" height="55" alt="AWS"/></a>
-<a href="https://www.docker.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" width="50" height="50" alt="Docker"/></a>
-<a href="https://git-scm.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="45" height="45" alt="Git"/></a>
-<a href="https://www.linux.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="45" height="45" alt="Linux"/></a>
-<a href="https://www.postman.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" width="45" height="45" alt="Postman"/></a>
-<a href="https://www.figma.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" width="45" height="45" alt="Figma"/></a>
-</p>
-
----
-
-### 📌 Featured Projects
-
-#### 🏦 Banking & Financial Systems
-
-Building scalable banking and microfinance platforms with:
-
-* Customer & KYC management
-* Loan management
-* EMI & repayment tracking
-* Account management
-* Role-based access control
-* Branch & employee management
-* Transaction management
-* Reports & PDF generation
-
-#### 🎓 Education Platforms
-
-Building education-focused platforms with:
-
-* Student management
-* LMS
-* Online examinations
-* Attendance
-* Performance analytics
-* Fee management
-* AI-powered learning features
-
-#### 🎟️ Event & Ticketing Platforms
-
-Working on platforms that help event organizers manage:
-
-* Event creation
-* Online ticketing
-* Payments
-* Attendee management
-* Event marketing
-* Customer communication
-
-#### 🤖 AI & Automation
-
-Exploring AI-powered applications including:
-
-* AI content generation
-* AI-assisted learning
-* Automated customer support
-* AI video generation
-* Intelligent recommendations
-* Developer productivity tools
-
----
-
-### 📊 GitHub Stats
-
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=gaurav01kumar&show_icons=true&theme=tokyonight&hide_border=true" alt="Gaurav's GitHub Stats"/>
+  <img src="https://komarev.com/ghpvc/?username=gaurav01kumar&label=PROFILE%20VIEWS&color=8a5cff&style=for-the-badge" alt="Profile Views"/>
+  <a href="https://linkedin.com/in/gaurav-kumar-5190a320a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://twitter.com/gauravk80254652"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
+  <a href="https://instagram.com/kr_gaurav01"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+  <a href="mailto:gauravkumar1raj@gmail.com"><img src="https://img.shields.io/badge/Email-ff7ad9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=gaurav01kumar&theme=tokyonight&hide_border=true" alt="Gaurav's GitHub Streak"/>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7df9ff,50:b98bff,100:ff7ad9&height=3" width="100%"/>
 
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gaurav01kumar&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-</p>
+## 👨‍💻 `whoami`
 
----
+<table>
+<tr>
+<td width="58%" valign="top">
 
-### 🤝 Connect With Me
-
-<p align="left">
-<a href="https://linkedin.com/in/gaurav-kumar-5190a320a" target="_blank">
-<img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" width="40" height="40" alt="LinkedIn"/>
-</a>
-
-<a href="https://twitter.com/gauravk80254652" target="_blank">
-<img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" width="40" height="40" alt="Twitter"/>
-</a>
-
-<a href="https://instagram.com/kr_gaurav01" target="_blank">
-<img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" width="40" height="40" alt="Instagram"/>
-</a>
-</p>
-
----
-
-### 💡 Currently Exploring
-
-```text
-React Native        █████████████████░░░
-System Design       ███████████████░░░░░
-AI Engineering      ███████████████░░░░░
-Web3                ████████████░░░░░░░░
-Three.js / WebGL    ██████████░░░░░░░░░░
-Cloud & DevOps      █████████████░░░░░░░
+```ts
+const gaurav = {
+  role:       "Full-Stack Developer",
+  location:   "Bihar, India 🇮🇳",
+  building:   ["Production web apps", "SaaS products"],
+  learning:   ["React Native", "Animations", "System Design"],
+  interests:  ["AI", "Web3", "Real-time apps", "Dev tools"],
+  askMeAbout: ["React", "Node.js", "Spring Boot", "PostgreSQL", "REST APIs"],
+  motto:      "Build things that solve real problems.",
+};
 ```
 
-> "Build things that solve real problems, learn continuously, and keep pushing the boundaries of what's possible."
+</td>
+<td width="42%" valign="top">
 
-⭐ **If you find my projects useful, consider giving them a star!**
+🔭 Shipping **production-grade SaaS**<br/>
+🌱 Learning **React Native & system design**<br/>
+🧠 Into **backend architecture & performance**<br/>
+🛠️ Love taking ideas **from zero → production**<br/>
+⚡ Exploring **AI, Web3 & real-time systems**
+
+</td>
+</tr>
+</table>
+
+## 🧰 Tech Arsenal
+
+<p align="center"><b>Frontend</b><br/>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,bootstrap,sass,threejs&theme=dark" alt="Frontend"/>
+</p>
+<p align="center"><b>Backend</b><br/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,java,spring,python,django,laravel&theme=dark" alt="Backend"/>
+</p>
+<p align="center"><b>Data · DevOps · Tools</b><br/>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,aws,docker,git,linux,postman,figma&theme=dark" alt="Data & Tools"/>
+</p>
+
+## 🚀 What I Build
+
+<table>
+<tr>
+<td align="center" width="25%">🏦<br/><b>Banking & Microfinance</b><br/><sub>KYC · Loans · EMI · RBAC · Branches · PDF reports</sub></td>
+<td align="center" width="25%">🎓<br/><b>Education Platforms</b><br/><sub>LMS · Exams · Attendance · Fees · AI learning</sub></td>
+<td align="center" width="25%">🎟️<br/><b>Events & Ticketing</b><br/><sub>Ticketing · Payments · Attendees · Marketing</sub></td>
+<td align="center" width="25%">🤖<br/><b>AI & Automation</b><br/><sub>Content gen · Support bots · Video · Recommendations</sub></td>
+</tr>
+</table>
+
+## 🏙️ My Contributions — in 3D
+
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" width="100%"/>
+</p>
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=gaurav01kumar&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b0f29&title_color=7df9ff&icon_color=ff7ad9&text_color=c9d6ff" alt="GitHub Stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gaurav01kumar&layout=compact&theme=tokyonight&hide_border=true&bg_color=0b0f29&title_color=7df9ff&text_color=c9d6ff" alt="Top Languages"/>
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=gaurav01kumar&theme=tokyonight&hide_border=true&background=0b0f29&ring=ff7ad9&fire=ff7ad9&currStreakLabel=7df9ff" alt="GitHub Streak"/>
+</p>
+
+## 🐍 Watch my snake eat my commits
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/gaurav01kumar/gaurav01kumar/output/snake-neon.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gaurav01kumar/gaurav01kumar/output/snake-light.svg"/>
+  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/gaurav01kumar/gaurav01kumar/output/snake-neon.svg" width="100%"/>
+</picture>
+
+## 💡 Currently Exploring
+
+```text
+React Native        █████████████████░░░  85%
+System Design       ███████████████░░░░░  75%
+AI Engineering      ███████████████░░░░░  75%
+Cloud & DevOps      █████████████░░░░░░░  65%
+Web3                ████████████░░░░░░░░  60%
+Three.js / WebGL    ██████████░░░░░░░░░░  50%
+```
+
+<p align="center">
+  <i>"Build things that solve real problems, learn continuously, and keep pushing the boundaries of what's possible."</i>
+</p>
+
+<p align="center">⭐ <b>If you find my projects useful, consider giving them a star!</b> ⭐</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7df9ff,50:b98bff,100:ff7ad9&height=120&section=footer" width="100%"/>
