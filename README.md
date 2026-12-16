@@ -124,7 +124,15 @@
 </tr>
 </table>
 
-## 🐍 Watch my snake eat my commits
+## 🐟 My fish is hungry for commits
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/gaurav01kumar/gaurav01kumar/output/fish-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gaurav01kumar/gaurav01kumar/output/fish-light.svg"/>
+  <img alt="A fish eating my real contribution graph" src="https://raw.githubusercontent.com/gaurav01kumar/gaurav01kumar/output/fish-dark.svg" width="100%"/>
+</picture>
+
+## 🐍 …and so is my snake
 
 <picture>
   <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/gaurav01kumar/gaurav01kumar/output/snake-neon.svg"/>
