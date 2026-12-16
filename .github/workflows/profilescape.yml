@@ -1,0 +1,66 @@
+name: Profilescape
+
+# Renders the 3D profile cards every day and keeps README.md up to date between the
+# <!-- profilescape:start --> and <!-- profilescape:end --> markers.
+# Playground: https://chethandvg.github.io/profilescape/#playground
+
+on:
+  schedule:
+    - cron: "23 4 * * *" # every day at 04:23 UTC
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/profilescape.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profilescape
+  cancel-in-progress: true
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: chethandvg/profilescape@v1
+        with:
+          cards: hero,stack,stats,3d,languages,repos,socials
+          readme: README.md
+          # Optional: add a PROFILESCAPE_TOKEN secret to include private contributions.
+          token: ${{ secrets.PROFILESCAPE_TOKEN || github.token }}
+          config: |
+            {
+              "theme": "aurora",
+              "options": {
+                "hero": {
+                  "name": "Gaurav Kumar",
+                  "role": "Full-Stack Developer · Software Engineer",
+                  "tagline": "Building scalable SaaS, banking & education platforms",
+                  "chips": ["React", "Flutter", "Node.js", "Spring Boot", "AWS"],
+                  "status": "open to collaboration · Bihar, India",
+                  "codeLanguage": "typescript",
+                  "codeFile": "gaurav.ts",
+                  "code": "const gaurav: Developer = {\n  name: \"Gaurav Kumar\",\n  base: \"Bihar, India\",\n  stack: [\"React\", \"Flutter\", \"Spring Boot\"],\n  cloud: \"AWS\",\n  focus: \"Scalable SaaS & fintech\",\n};\nawait ship(gaurav);"
+                },
+                "stack": {
+                  "icons": [
+                    "react", "nextjs", "reactnative:React Native", "flutter", "dart",
+                    "typescript", "javascript", "tailwind",
+                    "nodejs", "express", "java", "springboot:Spring Boot",
+                    "python", "django", "laravel",
+                    "postgresql", "mongodb", "mysql",
+                    "aws", "docker", "git", "linux", "postman", "figma"
+                  ]
+                },
+                "socials": {
+                  "links": {
+                    "linkedin": "gaurav-kumar-5190a320a",
+                    "x": "gauravk80254652",
+                    "instagram": "kr_gaurav01",
+                    "email": "gauravkumar1raj@gmail.com"
+                  }
+                }
+              }
+            }
