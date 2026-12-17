@@ -17,12 +17,12 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Gaurav01Kumar/Gaurav01Kumar/profilescape-output/stats-dark.svg" />
-  <img src="https://raw.githubusercontent.com/Gaurav01Kumar/Gaurav01Kumar/profilescape-output/stats-light.svg" alt="GitHub stats: 76 contributions in the last 12 months. Current streak: 1 day, Longest streak: 4 days, Commits: 71 past year, All-time: 593 since 2022, Best week: 17 in 7 days, On GitHub: 4 years." width="100%" />
+  <img src="https://raw.githubusercontent.com/Gaurav01Kumar/Gaurav01Kumar/profilescape-output/stats-light.svg" alt="GitHub stats: 77 contributions in the last 12 months. Current streak: 1 day, Longest streak: 4 days, Commits: 72 past year, All-time: 594 since 2022, Best week: 17 in 7 days, On GitHub: 4 years." width="100%" />
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Gaurav01Kumar/Gaurav01Kumar/profilescape-output/3d-dark.svg" />
-  <img src="https://raw.githubusercontent.com/Gaurav01Kumar/Gaurav01Kumar/profilescape-output/3d-light.svg" alt="3D contribution landscape: 76 contributions in the last year" width="100%" />
+  <img src="https://raw.githubusercontent.com/Gaurav01Kumar/Gaurav01Kumar/profilescape-output/3d-light.svg" alt="3D contribution landscape: 77 contributions in the last year" width="100%" />
 </picture>
 
 <picture>
